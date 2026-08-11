@@ -41,7 +41,7 @@ export default async function ProducersPage({
         />
         <button
           type="submit"
-          className="rounded-md bg-neutral-900 text-white text-sm px-4 py-2 hover:bg-neutral-700"
+          className="rounded-md bg-lime-700 text-white text-sm px-4 py-2 hover:bg-lime-800"
         >
           Add Producer
         </button>
