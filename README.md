@@ -16,6 +16,11 @@ The available tags are:
 - first-runnable-version: at the end of Introduction to Claude Code: Coding with Prompts -> Create the first runnable version
 - with-create-branch-skill
 
+You can start your own repo from scratch or skip ahead using a tag:
+```
+git clone https://github.com/ChrisPullToRefresh/feedstock-vibe <optional-folder-name>
+git checkout <required-tag-name>
+```
 
 
 ## Description
