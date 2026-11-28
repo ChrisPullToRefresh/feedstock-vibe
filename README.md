@@ -1,3 +1,10 @@
+## Introduction
+
+This is the repo for the lesson **Introduction to Claude Code: Coding with Prompts**
+You can find the course at:
+- [Spec-Driven Development for Agentic AI - O'Reilly](https://learning.oreilly.com/course/specdriven-development-for/9780135995624/)
+- [Spec-Driven Development for Agentic AI - Pearson](https://www.informit.com/store/spec-driven-development-for-agentic-ai-video-course-9780135995570)
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
