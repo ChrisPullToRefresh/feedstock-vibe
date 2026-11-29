@@ -13,8 +13,8 @@ You can find the course at:
 ## Tags
 
 The available tags are:
-- first-runnable-version: at the end of Introduction to Claude Code: Coding with Prompts -> Create the first runnable version
-- with-create-branch-skill
+- first-runnable-version: at the end of *Introduction to Claude Code: Coding with Prompts -> Create the first runnable version*
+- with-create-branch-skill: from *Introduction to Claude Code: Coding with Prompts -> Build reusable workflows with skills*
 
 You can start your own repo from scratch or skip ahead using a tag:
 ```
